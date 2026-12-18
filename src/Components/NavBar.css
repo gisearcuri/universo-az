@@ -1,0 +1,144 @@
+/* Franja de anuncios */
+.navbar__announcement {
+  width: 100%;
+  padding: 10px 20px;
+  background-color: #193d32;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Navegación principal */
+.navbar {
+  width: 100%;
+  min-height: 100px;
+  padding: 20px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background-color: #f4efe6;
+  border-bottom: 1px solid #e5ddcf;
+}
+
+/* Logo */
+.navbar__logo {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: #193d32;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar__logo span {
+  color: #b99a5b;
+}
+
+/* Enlaces */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar__links a {
+  color: #333333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar__links a:hover {
+  color: #b99a5b;
+}
+
+/* Carrito */
+.navbar__cart {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #193d32;
+  border-radius: 50%;
+  background-color: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar__cart:hover {
+  background-color: #193d32;
+  color: #ffffff;
+}
+
+.navbar__cart-count {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #783d43;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Firma */
+.navbar__credit {
+  font-size: 12px;
+  color: #777777;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar__links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 550px) {
+  .navbar {
+    padding: 18px 5%;
+    gap: 18px;
+  }
+
+  .navbar__logo {
+    font-size: 25px;
+  }
+
+  .navbar__links {
+    gap: 16px;
+  }
+
+  .navbar__links a {
+    font-size: 12px;
+  }
+
+  .navbar__credit {
+    display: block;
+    width: 100%;
+    order: 4;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 5px;
+  }
+}

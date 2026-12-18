@@ -1,0 +1,145 @@
+.categories-section {
+  padding: 90px 7%;
+  background-color: #F4EFE6;
+}
+
+/* ENCABEZADO */
+
+.categories-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.categories-subtitle {
+  color: #B99A5B;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.categories-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: normal;
+  color: #193D32;
+  margin: 18px 0;
+}
+
+.categories-heading p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* GRILLA */
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* TARJETAS */
+
+.category-card {
+  overflow: hidden;
+  background-color: white;
+}
+
+.category-image-container {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+}
+
+.category-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.category-card:hover .category-image {
+  transform: scale(1.08);
+}
+
+/* CAPA DE TEXTO */
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+
+  padding: 25px 15px;
+
+  text-align: center;
+
+  background: linear-gradient(
+    to top,
+    rgba(25, 61, 50, 0.9),
+    rgba(25, 61, 50, 0.05)
+  );
+
+  color: white;
+}
+
+.category-overlay h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.category-overlay p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* BOTÓN */
+
+.category-button {
+  padding: 11px 20px;
+
+  border: 1px solid #D6BD86;
+  color: white;
+
+  font-size: 10px;
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition: all 0.3s;
+}
+
+.category-button:hover {
+  background-color: #B99A5B;
+  border-color: #B99A5B;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .categories-section {
+    padding: 60px 5%;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .category-image-container {
+    height: 350px;
+  }
+}
