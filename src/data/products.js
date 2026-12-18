@@ -11,7 +11,7 @@ const products = [
     id: 1,
     name: "Corona navideña clásica",
     description: "Corona decorativa con detalles en verde y dorado.",
-    price: 25000,
+    price: 13000,
     category: "coronas",
     image: "/images/products/corona-1.jpg",
   },
